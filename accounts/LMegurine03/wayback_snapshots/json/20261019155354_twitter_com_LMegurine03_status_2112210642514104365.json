@@ -1,0 +1,387 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2112209580927426560",
+        "13_2112209997769908224",
+        "13_2112210280986079232",
+        "13_2112210557164310528"
+      ]
+    },
+    "author_id": "1877035470615638016",
+    "conversation_id": "2112210642514104365",
+    "created_at": "2026-10-19T15:53:54.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T16:53:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112210642514104365"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/r8ETd13lqv",
+          "end": 160,
+          "expanded_url": "https://x.com/LMegurine03/status/2112210642514104365/video/1",
+          "media_key": "13_2112209580927426560",
+          "start": 137,
+          "url": "https://t.co/r8ETd13lqv"
+        },
+        {
+          "display_url": "pic.x.com/r8ETd13lqv",
+          "end": 160,
+          "expanded_url": "https://x.com/LMegurine03/status/2112210642514104365/video/1",
+          "media_key": "13_2112209997769908224",
+          "start": 137,
+          "url": "https://t.co/r8ETd13lqv"
+        },
+        {
+          "display_url": "pic.x.com/r8ETd13lqv",
+          "end": 160,
+          "expanded_url": "https://x.com/LMegurine03/status/2112210642514104365/video/1",
+          "media_key": "13_2112210280986079232",
+          "start": 137,
+          "url": "https://t.co/r8ETd13lqv"
+        },
+        {
+          "display_url": "pic.x.com/r8ETd13lqv",
+          "end": 160,
+          "expanded_url": "https://x.com/LMegurine03/status/2112210642514104365/video/1",
+          "media_key": "13_2112210557164310528",
+          "start": 137,
+          "url": "https://t.co/r8ETd13lqv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112210642514104365",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2112209580927426560"
+      },
+      {
+        "media_key": "13_2112209997769908224"
+      },
+      {
+        "media_key": "13_2112210280986079232"
+      },
+      {
+        "media_key": "13_2112210557164310528"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这个是金石滩的海浪，是在风暴结束后那天的下午，这个时候确实能看出很明显的涌浪，但是强度已经削弱不少，不过确实有一点大洋海岸的感觉了，观赏性其实还不错，像大连这种内海沿岸的地区，平时更多局地小规模的风浪还是多一些的，一般这种长距离传播周期比较长的涌浪，一年也就能看到几次而已 https://t.co/r8ETd13lqv"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 137400,
+        "height": 720,
+        "media_key": "13_2112209580927426560",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112209580927426560/img/wHPZS9Tf0fyaLG1i.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112209580927426560/vid/avc1/480x270/MsMRUdGtMbPyj9eS.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112209580927426560/vid/avc1/640x360/XV5OoyCidfVOKuLZ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112209580927426560/vid/avc1/1280x720/OIJ-FGIKHPY3eXyz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112209580927426560/pl/z-U6TjxC-hupPFfC.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 83000,
+        "height": 720,
+        "media_key": "13_2112209997769908224",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112209997769908224/img/3zMnhT7LdpUmbZPE.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112209997769908224/vid/avc1/480x270/nThDLPblZA0HmEC2.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112209997769908224/vid/avc1/640x360/VIclV3gd572PjxyA.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112209997769908224/vid/avc1/1280x720/YtjDoLo9DjqBA97S.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112209997769908224/pl/WgA-SNiMb_8idelm.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 59301,
+        "height": 720,
+        "media_key": "13_2112210280986079232",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112210280986079232/img/P6OuPUy6CtKXiSRv.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112210280986079232/vid/avc1/480x270/cfM5AfckAlFbGwTc.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112210280986079232/vid/avc1/640x360/JYA4cmKfC2IV9PzG.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112210280986079232/vid/avc1/1280x720/3BN6wz9qfrxXSfSE.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112210280986079232/pl/-0fkfDGWbaDF15kZ.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 22280,
+        "height": 720,
+        "media_key": "13_2112210557164310528",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112210557164310528/img/VpJl8w59Ugznrzav.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112210557164310528/vid/avc1/480x270/bgSYStTxEXOWYYRF.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112210557164310528/vid/avc1/640x360/66KXEFl4p_NShkgw.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112210557164310528/vid/avc1/1280x720/ux_m2-QXxWxHSHho.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112210557164310528/pl/fUcnzamUC8VvgoUj.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112209580927426560",
+            "13_2112209997769908224",
+            "13_2112210280986079232",
+            "13_2112210557164310528"
+          ]
+        },
+        "author_id": "1877035470615638016",
+        "conversation_id": "2112210642514104365",
+        "created_at": "2026-10-19T15:53:54.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T16:53:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112210642514104365"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r8ETd13lqv",
+              "end": 160,
+              "expanded_url": "https://x.com/LMegurine03/status/2112210642514104365/video/1",
+              "media_key": "13_2112209580927426560",
+              "start": 137,
+              "url": "https://t.co/r8ETd13lqv"
+            },
+            {
+              "display_url": "pic.x.com/r8ETd13lqv",
+              "end": 160,
+              "expanded_url": "https://x.com/LMegurine03/status/2112210642514104365/video/1",
+              "media_key": "13_2112209997769908224",
+              "start": 137,
+              "url": "https://t.co/r8ETd13lqv"
+            },
+            {
+              "display_url": "pic.x.com/r8ETd13lqv",
+              "end": 160,
+              "expanded_url": "https://x.com/LMegurine03/status/2112210642514104365/video/1",
+              "media_key": "13_2112210280986079232",
+              "start": 137,
+              "url": "https://t.co/r8ETd13lqv"
+            },
+            {
+              "display_url": "pic.x.com/r8ETd13lqv",
+              "end": 160,
+              "expanded_url": "https://x.com/LMegurine03/status/2112210642514104365/video/1",
+              "media_key": "13_2112210557164310528",
+              "start": 137,
+              "url": "https://t.co/r8ETd13lqv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112210642514104365",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2112209580927426560"
+          },
+          {
+            "media_key": "13_2112209997769908224"
+          },
+          {
+            "media_key": "13_2112210280986079232"
+          },
+          {
+            "media_key": "13_2112210557164310528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这个是金石滩的海浪，是在风暴结束后那天的下午，这个时候确实能看出很明显的涌浪，但是强度已经削弱不少，不过确实有一点大洋海岸的感觉了，观赏性其实还不错，像大连这种内海沿岸的地区，平时更多局地小规模的风浪还是多一些的，一般这种长距离传播周期比较长的涌浪，一年也就能看到几次而已 https://t.co/r8ETd13lqv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-01-08T16:52:03.000Z",
+        "description": "Luka fans｜深柜mtx｜互fo｜07｜181/57｜泛性恋｜INTP｜坐标大连｜日语初学者｜随机掉落日常｜欢迎私信｜OCD，ASD，ADHD，Cluster B倾向｜可能有点攻击性，如有误伤抱歉｜希望和大家做朋友~  主队@realmadrid 逃生舱@KChiharu20 主人@YesterdayOrange",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 115,
+                "username": "realmadrid"
+              },
+              {
+                "end": 141,
+                "start": 130,
+                "username": "KChiharu20"
+              },
+              {
+                "end": 160,
+                "start": 144,
+                "username": "YesterdayOrange"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/pncyszdusc75790",
+                "end": 23,
+                "expanded_url": "https://ngl.link/pncyszdusc75790",
+                "start": 0,
+                "url": "https://t.co/TPt8JQZ6F0"
+              }
+            ]
+          }
+        },
+        "id": "1877035470615638016",
+        "is_identity_verified": false,
+        "location": "Castilla, Madrid",
+        "most_recent_tweet_id": "2112210642514104365",
+        "name": "Luka Megurine 03🍥",
+        "pinned_tweet_id": "1909615625351364662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1877035470615638016/1789407748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039258162285682688/lVZHAZnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4472,
+          "following_count": 5332,
+          "like_count": 9432,
+          "listed_count": 9,
+          "media_count": 2419,
+          "tweet_count": 8091
+        },
+        "url": "https://t.co/TPt8JQZ6F0",
+        "username": "LMegurine03",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

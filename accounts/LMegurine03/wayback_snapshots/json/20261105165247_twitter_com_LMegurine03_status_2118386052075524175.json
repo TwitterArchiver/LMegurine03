@@ -1,0 +1,399 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118385869489057793",
+        "13_2118385941698240512"
+      ]
+    },
+    "author_id": "1877035470615638016",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A Video Game Publisher like 'Activision'",
+          "id": "78",
+          "name": "Video Game Publisher"
+        },
+        "entity": {
+          "description": "Konami",
+          "id": "989942287638478849",
+          "name": "Konami"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Konami",
+          "id": "989942287638478849",
+          "name": "Konami"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Video Game Publisher",
+          "id": "1070028312276127746",
+          "name": "Game development"
+        }
+      }
+    ],
+    "conversation_id": "2118386052075524175",
+    "created_at": "2026-11-05T16:52:47.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T17:52:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118386052075524175"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/pVAno85V83",
+          "end": 95,
+          "expanded_url": "https://x.com/LMegurine03/status/2118386052075524175/video/1",
+          "media_key": "13_2118385869489057793",
+          "start": 72,
+          "url": "https://t.co/pVAno85V83"
+        },
+        {
+          "display_url": "pic.x.com/pVAno85V83",
+          "end": 95,
+          "expanded_url": "https://x.com/LMegurine03/status/2118386052075524175/video/1",
+          "media_key": "13_2118385941698240512",
+          "start": 72,
+          "url": "https://t.co/pVAno85V83"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118386052075524175",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2118385869489057793"
+      },
+      {
+        "media_key": "13_2118385941698240512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "实况足球抽卡实录😋\n40抽拿下加图索和费雷尔，对于现在阵容来说是属于后场的关键补强了……该说不说konami这个抽卡动画做的感觉也挺不错的（） https://t.co/pVAno85V83"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14257,
+        "height": 582,
+        "media_key": "13_2118385869489057793",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118385869489057793/img/ociHZxtTRmhgr6_k.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118385869489057793/vid/avc1/592x270/h2qumNncSWa6-yaw.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118385869489057793/vid/avc1/790x360/3KjbWJndIobpJQh8.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118385869489057793/vid/avc1/1280x582/CcC8aVF2qJ0OtHmH.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118385869489057793/pl/0OwwaK8FQ2KzR_Fx.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 13769,
+        "height": 582,
+        "media_key": "13_2118385941698240512",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118385941698240512/img/etP_Lq1wcBdiSPqI.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118385941698240512/vid/avc1/592x270/nA7nLOLnBcE_J0_L.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118385941698240512/vid/avc1/790x360/NEiMVjs6FH5k8d2v.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118385941698240512/vid/avc1/1280x582/4-NxLnHfj3l8_Tqf.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118385941698240512/pl/e-USH0kAptuaiLXk.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118385869489057793",
+            "13_2118385941698240512"
+          ]
+        },
+        "author_id": "1877035470615638016",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A Video Game Publisher like 'Activision'",
+              "id": "78",
+              "name": "Video Game Publisher"
+            },
+            "entity": {
+              "description": "Konami",
+              "id": "989942287638478849",
+              "name": "Konami"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Konami",
+              "id": "989942287638478849",
+              "name": "Konami"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Publisher",
+              "id": "1070028312276127746",
+              "name": "Game development"
+            }
+          }
+        ],
+        "conversation_id": "2118386052075524175",
+        "created_at": "2026-11-05T16:52:47.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T17:52:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118386052075524175"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pVAno85V83",
+              "end": 95,
+              "expanded_url": "https://x.com/LMegurine03/status/2118386052075524175/video/1",
+              "media_key": "13_2118385869489057793",
+              "start": 72,
+              "url": "https://t.co/pVAno85V83"
+            },
+            {
+              "display_url": "pic.x.com/pVAno85V83",
+              "end": 95,
+              "expanded_url": "https://x.com/LMegurine03/status/2118386052075524175/video/1",
+              "media_key": "13_2118385941698240512",
+              "start": 72,
+              "url": "https://t.co/pVAno85V83"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118386052075524175",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118385869489057793"
+          },
+          {
+            "media_key": "13_2118385941698240512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "实况足球抽卡实录😋\n40抽拿下加图索和费雷尔，对于现在阵容来说是属于后场的关键补强了……该说不说konami这个抽卡动画做的感觉也挺不错的（） https://t.co/pVAno85V83"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-01-08T16:52:03.000Z",
+        "description": "Luka fans｜深柜mtx｜互fo｜07｜181/57｜泛性恋｜INTP｜坐标大连｜日语初学者｜随机掉落日常｜欢迎私信｜OCD，ASD，ADHD，Cluster B倾向｜可能有点攻击性，如有误伤抱歉｜希望和大家做朋友~  主队@realmadrid 逃生舱@KChiharu20 主人@YesterdayOrange",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 115,
+                "username": "realmadrid"
+              },
+              {
+                "end": 141,
+                "start": 130,
+                "username": "KChiharu20"
+              },
+              {
+                "end": 160,
+                "start": 144,
+                "username": "YesterdayOrange"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/pncyszdusc75790",
+                "end": 23,
+                "expanded_url": "https://ngl.link/pncyszdusc75790",
+                "start": 0,
+                "url": "https://t.co/TPt8JQZ6F0"
+              }
+            ]
+          }
+        },
+        "id": "1877035470615638016",
+        "is_identity_verified": false,
+        "location": "Castilla, Madrid",
+        "most_recent_tweet_id": "2118386052075524175",
+        "name": "Luka Megurine 03🍥",
+        "pinned_tweet_id": "1909615625351364662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1877035470615638016/1789407748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039258162285682688/lVZHAZnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4628,
+          "following_count": 5297,
+          "like_count": 9677,
+          "listed_count": 9,
+          "media_count": 2485,
+          "tweet_count": 8339
+        },
+        "url": "https://t.co/TPt8JQZ6F0",
+        "username": "LMegurine03",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

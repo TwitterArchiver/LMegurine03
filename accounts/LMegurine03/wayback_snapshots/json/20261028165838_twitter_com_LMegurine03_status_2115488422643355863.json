@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1877035470615638016",
+    "conversation_id": "2115248322235830440",
+    "created_at": "2026-10-28T16:58:38.000Z",
+    "display_text_range": [
+      29,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T17:58:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115488422643355863"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1839546121888423937",
+          "start": 0,
+          "username": "plastic_average"
+        },
+        {
+          "end": 28,
+          "id": "1953249928320565254",
+          "start": 17,
+          "username": "JiaYu56300"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115488422643355863",
+    "in_reply_to_user_id": "1839546121888423937",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115264901782643002",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@plastic_average @JiaYu56300 好诶😋"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1877035470615638016",
+        "conversation_id": "2115248322235830440",
+        "created_at": "2026-10-28T16:58:38.000Z",
+        "display_text_range": [
+          29,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T17:58:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115488422643355863"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1839546121888423937",
+              "start": 0,
+              "username": "plastic_average"
+            },
+            {
+              "end": 28,
+              "id": "1953249928320565254",
+              "start": 17,
+              "username": "JiaYu56300"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115488422643355863",
+        "in_reply_to_user_id": "1839546121888423937",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115264901782643002",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@plastic_average @JiaYu56300 好诶😋"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1839546121888423937",
+        "conversation_id": "2115248322235830440",
+        "created_at": "2026-10-28T02:10:26.000Z",
+        "display_text_range": [
+          25,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T03:10:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115264901782643002"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1953249928320565254",
+              "start": 0,
+              "username": "JiaYu56300"
+            },
+            {
+              "end": 24,
+              "id": "1877035470615638016",
+              "start": 12,
+              "username": "LMegurine03"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115264901782643002",
+        "in_reply_to_user_id": "1953249928320565254",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115248322235830440",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JiaYu56300 @LMegurine03 还有河口环节"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-01-08T16:52:03.000Z",
+        "description": "Luka fans｜深柜mtx｜互fo｜07｜181/57｜泛性恋｜INTP｜坐标大连｜日语初学者｜随机掉落日常｜欢迎私信｜OCD，ASD，ADHD，Cluster B倾向｜可能有点攻击性，如有误伤抱歉｜希望和大家做朋友~  主队@realmadrid 逃生舱@KChiharu20 主人@YesterdayOrange",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 115,
+                "username": "realmadrid"
+              },
+              {
+                "end": 141,
+                "start": 130,
+                "username": "KChiharu20"
+              },
+              {
+                "end": 160,
+                "start": 144,
+                "username": "YesterdayOrange"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/pncyszdusc75790",
+                "end": 23,
+                "expanded_url": "https://ngl.link/pncyszdusc75790",
+                "start": 0,
+                "url": "https://t.co/TPt8JQZ6F0"
+              }
+            ]
+          }
+        },
+        "id": "1877035470615638016",
+        "is_identity_verified": false,
+        "location": "Castilla, Madrid",
+        "most_recent_tweet_id": "2115488422643355863",
+        "name": "Luka Megurine 03🍥",
+        "pinned_tweet_id": "1909615625351364662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1877035470615638016/1789407748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039258162285682688/lVZHAZnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4537,
+          "following_count": 5215,
+          "like_count": 9569,
+          "listed_count": 9,
+          "media_count": 2446,
+          "tweet_count": 8189
+        },
+        "url": "https://t.co/TPt8JQZ6F0",
+        "username": "LMegurine03",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-27T06:03:13.000Z",
+        "description": "塑料袋9.9包邮",
+        "id": "1839546121888423937",
+        "is_identity_verified": false,
+        "location": "Earth",
+        "most_recent_tweet_id": "2115264901782643002",
+        "name": "Plast1c",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110934922169090048/wTrtIpoB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 9,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 8
+        },
+        "url": "",
+        "username": "plastic_average",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-07T00:21:02.000Z",
+        "description": "DIY HRT💊🍬🍭🍥🏳‍⚧168/48kg(同类求互关喵)\n喜欢二次元，音游，速核，cosplay，魔爪控，od，i/e人随机，多重人格，利他主义，泛性恋，花刀艺术，雌小鬼，图灵派",
+        "id": "1953249928320565254",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115318130050531391",
+        "name": "食用性少女🍥🏳‍⚧",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1953249928320565254/1782178790",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114522653667311616/NlpG-AZx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 152,
+          "following_count": 97,
+          "like_count": 256,
+          "listed_count": 0,
+          "media_count": 53,
+          "tweet_count": 122
+        },
+        "url": "",
+        "username": "JiaYu56300",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

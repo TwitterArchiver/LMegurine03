@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1877035470615638016",
+    "conversation_id": "2114780119491657777",
+    "created_at": "2026-10-26T18:14:29.000Z",
+    "display_text_range": [
+      13,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T19:14:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114782735751606514"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1371679304287883265",
+          "start": 0,
+          "username": "Djrongiaui1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114782735751606514",
+    "in_reply_to_user_id": "1371679304287883265",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114782417374573019",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Djrongiaui1 如果是在桃源市场的话应该就是同一只，似乎看到过它不止一次（"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 16011,
+        "height": 1280,
+        "media_key": "13_2091068304408625152",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2091068304408625152/img/z2yCRlZaFAWWNRBK.jpg",
+        "public_metrics": {
+          "view_count": 51
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2091068304408625152/vid/avc1/320x568/exEXOsG76H6ju7K2.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2091068304408625152/vid/avc1/480x852/euQPMkX8kV_AyA35.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2091068304408625152/vid/avc1/720x1280/RWOAYi4VYfRzjEAq.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2091068304408625152/pl/D0uGgKoE8SiRSQiw.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1877035470615638016",
+        "conversation_id": "2114780119491657777",
+        "created_at": "2026-10-26T18:14:29.000Z",
+        "display_text_range": [
+          13,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T19:14:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114782735751606514"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1371679304287883265",
+              "start": 0,
+              "username": "Djrongiaui1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114782735751606514",
+        "in_reply_to_user_id": "1371679304287883265",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114782417374573019",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Djrongiaui1 如果是在桃源市场的话应该就是同一只，似乎看到过它不止一次（"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2091068304408625152"
+          ],
+          "media_source_tweet_id": [
+            "2091068369068003457"
+          ]
+        },
+        "author_id": "1371679304287883265",
+        "conversation_id": "2114780119491657777",
+        "created_at": "2026-10-26T18:13:13.000Z",
+        "display_text_range": [
+          13,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T19:13:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114782417374573019"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1877035470615638016",
+              "start": 0,
+              "username": "LMegurine03"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jdO4LHMjkY",
+              "end": 53,
+              "expanded_url": "https://x.com/djrongiaui1/status/2091068369068003457/video/1?s=46",
+              "media_key": "13_2091068304408625152",
+              "start": 30,
+              "url": "https://t.co/jdO4LHMjkY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114782417374573019",
+        "in_reply_to_user_id": "1877035470615638016",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2091068304408625152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114780119491657777",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LMegurine03 …我拍的这只和它会是亲戚吗？🤔\n\nhttps://t.co/jdO4LHMjkY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-01-08T16:52:03.000Z",
+        "description": "Luka fans｜深柜mtx｜互fo｜07｜181/57｜泛性恋｜INTP｜坐标大连｜日语初学者｜随机掉落日常｜欢迎私信｜OCD，ASD，ADHD，Cluster B倾向｜可能有点攻击性，如有误伤抱歉｜希望和大家做朋友~  主队@realmadrid 逃生舱@KChiharu20 主人@YesterdayOrange",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 115,
+                "username": "realmadrid"
+              },
+              {
+                "end": 141,
+                "start": 130,
+                "username": "KChiharu20"
+              },
+              {
+                "end": 160,
+                "start": 144,
+                "username": "YesterdayOrange"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/pncyszdusc75790",
+                "end": 23,
+                "expanded_url": "https://ngl.link/pncyszdusc75790",
+                "start": 0,
+                "url": "https://t.co/TPt8JQZ6F0"
+              }
+            ]
+          }
+        },
+        "id": "1877035470615638016",
+        "is_identity_verified": false,
+        "location": "Castilla, Madrid",
+        "most_recent_tweet_id": "2114782735751606514",
+        "name": "Luka Megurine 03🍥",
+        "pinned_tweet_id": "1909615625351364662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1877035470615638016/1789407748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039258162285682688/lVZHAZnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4480,
+          "following_count": 5144,
+          "like_count": 9479,
+          "listed_count": 9,
+          "media_count": 2436,
+          "tweet_count": 8138
+        },
+        "url": "https://t.co/TPt8JQZ6F0",
+        "username": "LMegurine03",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-16T04:26:56.000Z",
+        "description": "クソリプを量産する在日限界チャイニーズ/イラスト垢→@wangdao810/中文推（已被冻）→@ooorjd4",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 26,
+                "username": "wangdao810"
+              },
+              {
+                "end": 55,
+                "start": 47,
+                "username": "ooorjd4"
+              }
+            ]
+          }
+        },
+        "id": "1371679304287883265",
+        "is_identity_verified": false,
+        "location": "永遠の18歳",
+        "most_recent_tweet_id": "2114782417374573019",
+        "name": "ヒト型ネコリプ量産機(低浮上)",
+        "pinned_tweet_id": "1788598356601885035",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1371679304287883265/1734297431",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107475540521484288/hDp-fsjY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1418,
+          "following_count": 2890,
+          "like_count": 32816,
+          "listed_count": 7,
+          "media_count": 1733,
+          "tweet_count": 31965
+        },
+        "url": "",
+        "username": "Djrongiaui1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

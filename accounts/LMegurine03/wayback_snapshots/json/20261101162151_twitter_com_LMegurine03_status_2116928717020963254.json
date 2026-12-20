@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116928674163560448",
+        "3_2116928687975321600",
+        "3_2116928700759646208"
+      ]
+    },
+    "author_id": "1877035470615638016",
+    "conversation_id": "2116928717020963254",
+    "created_at": "2026-11-01T16:21:51.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T17:21:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116928717020963254"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/M2wbLDoGZd",
+          "end": 160,
+          "expanded_url": "https://x.com/LMegurine03/status/2116928717020963254/photo/1",
+          "media_key": "3_2116928674163560448",
+          "start": 137,
+          "url": "https://t.co/M2wbLDoGZd"
+        },
+        {
+          "display_url": "pic.x.com/M2wbLDoGZd",
+          "end": 160,
+          "expanded_url": "https://x.com/LMegurine03/status/2116928717020963254/photo/1",
+          "media_key": "3_2116928687975321600",
+          "start": 137,
+          "url": "https://t.co/M2wbLDoGZd"
+        },
+        {
+          "display_url": "pic.x.com/M2wbLDoGZd",
+          "end": 160,
+          "expanded_url": "https://x.com/LMegurine03/status/2116928717020963254/photo/1",
+          "media_key": "3_2116928700759646208",
+          "start": 137,
+          "url": "https://t.co/M2wbLDoGZd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116928717020963254",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116928674163560448"
+      },
+      {
+        "media_key": "3_2116928687975321600"
+      },
+      {
+        "media_key": "3_2116928700759646208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "从黑石礁到星海广场的海岸线……广场上的颜色还是很丰富的，但中间的一段住宅还是偏多一些，看上去就是清一色黑白之间的对比，一时间还以为是没有图传了（\n最后是黑石礁广场和海洋大学，广场的空地上原来有一个充气的马型雕塑，也就是大连非著名景点\"朝南斜马\"，现在看来是拆除了，好可惜（ https://t.co/M2wbLDoGZd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2160,
+        "media_key": "3_2116928674163560448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWDXacZbkAAdneh.jpg",
+        "width": 3840
+      },
+      {
+        "height": 2160,
+        "media_key": "3_2116928687975321600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWDXbP2aUAAgxfw.jpg",
+        "width": 3840
+      },
+      {
+        "height": 2160,
+        "media_key": "3_2116928700759646208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWDXb_eboAAck2N.jpg",
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116928674163560448",
+            "3_2116928687975321600",
+            "3_2116928700759646208"
+          ]
+        },
+        "author_id": "1877035470615638016",
+        "conversation_id": "2116928717020963254",
+        "created_at": "2026-11-01T16:21:51.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T17:21:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116928717020963254"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/M2wbLDoGZd",
+              "end": 160,
+              "expanded_url": "https://x.com/LMegurine03/status/2116928717020963254/photo/1",
+              "media_key": "3_2116928674163560448",
+              "start": 137,
+              "url": "https://t.co/M2wbLDoGZd"
+            },
+            {
+              "display_url": "pic.x.com/M2wbLDoGZd",
+              "end": 160,
+              "expanded_url": "https://x.com/LMegurine03/status/2116928717020963254/photo/1",
+              "media_key": "3_2116928687975321600",
+              "start": 137,
+              "url": "https://t.co/M2wbLDoGZd"
+            },
+            {
+              "display_url": "pic.x.com/M2wbLDoGZd",
+              "end": 160,
+              "expanded_url": "https://x.com/LMegurine03/status/2116928717020963254/photo/1",
+              "media_key": "3_2116928700759646208",
+              "start": 137,
+              "url": "https://t.co/M2wbLDoGZd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116928717020963254",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116928674163560448"
+          },
+          {
+            "media_key": "3_2116928687975321600"
+          },
+          {
+            "media_key": "3_2116928700759646208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "从黑石礁到星海广场的海岸线……广场上的颜色还是很丰富的，但中间的一段住宅还是偏多一些，看上去就是清一色黑白之间的对比，一时间还以为是没有图传了（\n最后是黑石礁广场和海洋大学，广场的空地上原来有一个充气的马型雕塑，也就是大连非著名景点\"朝南斜马\"，现在看来是拆除了，好可惜（ https://t.co/M2wbLDoGZd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-01-08T16:52:03.000Z",
+        "description": "Luka fans｜深柜mtx｜互fo｜07｜181/57｜泛性恋｜INTP｜坐标大连｜日语初学者｜随机掉落日常｜欢迎私信｜OCD，ASD，ADHD，Cluster B倾向｜可能有点攻击性，如有误伤抱歉｜希望和大家做朋友~  主队@realmadrid 逃生舱@KChiharu20 主人@YesterdayOrange",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 115,
+                "username": "realmadrid"
+              },
+              {
+                "end": 141,
+                "start": 130,
+                "username": "KChiharu20"
+              },
+              {
+                "end": 160,
+                "start": 144,
+                "username": "YesterdayOrange"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/pncyszdusc75790",
+                "end": 23,
+                "expanded_url": "https://ngl.link/pncyszdusc75790",
+                "start": 0,
+                "url": "https://t.co/TPt8JQZ6F0"
+              }
+            ]
+          }
+        },
+        "id": "1877035470615638016",
+        "is_identity_verified": false,
+        "location": "Castilla, Madrid",
+        "most_recent_tweet_id": "2116928717020963254",
+        "name": "Luka Megurine 03🍥",
+        "pinned_tweet_id": "1909615625351364662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1877035470615638016/1789407748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039258162285682688/lVZHAZnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4583,
+          "following_count": 5271,
+          "like_count": 9610,
+          "listed_count": 9,
+          "media_count": 2461,
+          "tweet_count": 8243
+        },
+        "url": "https://t.co/TPt8JQZ6F0",
+        "username": "LMegurine03",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

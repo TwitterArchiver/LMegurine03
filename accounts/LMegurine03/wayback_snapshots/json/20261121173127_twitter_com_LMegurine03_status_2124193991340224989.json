@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1877035470615638016",
+    "conversation_id": "2123832207550841047",
+    "created_at": "2026-11-21T17:31:27.000Z",
+    "display_text_range": [
+      14,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T18:31:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124193991340224989"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1880567284605030400",
+          "start": 0,
+          "username": "Re_AloneStar"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124193991340224989",
+    "in_reply_to_user_id": "1880567284605030400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124028923009028524",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Re_AloneStar 唉，这个确实，大连民营线路能控制在10到20分钟之内班次的真是屈指可数"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1877035470615638016",
+        "conversation_id": "2123832207550841047",
+        "created_at": "2026-11-21T17:31:27.000Z",
+        "display_text_range": [
+          14,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T18:31:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124193991340224989"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1880567284605030400",
+              "start": 0,
+              "username": "Re_AloneStar"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124193991340224989",
+        "in_reply_to_user_id": "1880567284605030400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124028923009028524",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Re_AloneStar 唉，这个确实，大连民营线路能控制在10到20分钟之内班次的真是屈指可数"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1880567284605030400",
+        "conversation_id": "2123832207550841047",
+        "created_at": "2026-11-21T06:35:32.000Z",
+        "display_text_range": [
+          13,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T07:35:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124028923009028524"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1877035470615638016",
+              "start": 0,
+              "username": "LMegurine03"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124028923009028524",
+        "in_reply_to_user_id": "1877035470615638016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123832207550841047",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LMegurine03 开发区811：孩子们我一小时一趟车"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-01-08T16:52:03.000Z",
+        "description": "Luka fans｜深柜mtx｜互fo｜07｜181/57｜泛性恋｜INTP｜坐标大连｜日语初学者｜随机掉落日常｜欢迎私信｜OCD，ASD，ADHD，Cluster B倾向｜可能有点攻击性，如有误伤抱歉｜希望和大家做朋友~  主队@realmadrid 逃生舱@KChiharu20 主人@YesterdayOrange",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 115,
+                "username": "realmadrid"
+              },
+              {
+                "end": 141,
+                "start": 130,
+                "username": "KChiharu20"
+              },
+              {
+                "end": 160,
+                "start": 144,
+                "username": "YesterdayOrange"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/pncyszdusc75790",
+                "end": 23,
+                "expanded_url": "https://ngl.link/pncyszdusc75790",
+                "start": 0,
+                "url": "https://t.co/TPt8JQZ6F0"
+              }
+            ]
+          }
+        },
+        "id": "1877035470615638016",
+        "is_identity_verified": false,
+        "location": "Castilla, Madrid",
+        "most_recent_tweet_id": "2124193991340224989",
+        "name": "Luka Megurine 03🍥",
+        "pinned_tweet_id": "1909615625351364662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1877035470615638016/1789407748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039258162285682688/lVZHAZnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4809,
+          "following_count": 5490,
+          "like_count": 10055,
+          "listed_count": 9,
+          "media_count": 2558,
+          "tweet_count": 8658
+        },
+        "url": "https://t.co/TPt8JQZ6F0",
+        "username": "LMegurine03",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-18T10:46:59.000Z",
+        "description": "二代目 永远怀念 @RST_AloneStar\nCN/EN OK! JP下手｜MUG Player｜前xyn已断糖一年｜你喜欢我=我喜欢你｜看成分回fo｜一般路过桑椹厨❤️｜愿我们在遥远的彼方相遇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 9,
+                "username": "RST_AloneStar"
+              }
+            ]
+          }
+        },
+        "id": "1880567284605030400",
+        "is_identity_verified": false,
+        "location": "在你身边",
+        "most_recent_tweet_id": "2124029994913714244",
+        "name": "_AloneStar_🍥 2nd Ver.",
+        "pinned_tweet_id": "2123068494807978469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1880567284605030400/1780277364",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077419737953501184/XUWXye_F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 235,
+          "like_count": 519,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 336
+        },
+        "url": "",
+        "username": "Re_AloneStar",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1877035470615638016",
+    "conversation_id": "2120216276195037686",
+    "created_at": "2026-11-10T18:05:26.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T19:05:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120216276195037686"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/tofupan_/statu…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/tofupan_/status/2119756846563254555",
+          "start": 16,
+          "url": "https://t.co/6W3G1URYxR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120216276195037686",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119756846563254555",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我感觉13和16可以尝试一下😋 https://t.co/6W3G1URYxR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1312,
+        "media_key": "3_2119756802460160000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrjlLTbEAA7wOj.jpg",
+        "width": 1199
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1877035470615638016",
+        "conversation_id": "2120216276195037686",
+        "created_at": "2026-11-10T18:05:26.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T19:05:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120216276195037686"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tofupan_/statu…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/tofupan_/status/2119756846563254555",
+              "start": 16,
+              "url": "https://t.co/6W3G1URYxR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120216276195037686",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119756846563254555",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我感觉13和16可以尝试一下😋 https://t.co/6W3G1URYxR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119756802460160000"
+          ]
+        },
+        "author_id": "1958877578862936064",
+        "conversation_id": "2119756846563254555",
+        "created_at": "2026-11-09T11:39:50.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T12:39:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119756846563254555"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "ぱんの図解"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ppBTwgCL6u",
+              "end": 135,
+              "expanded_url": "https://x.com/tofupan_/status/2119756846563254555/photo/1",
+              "media_key": "3_2119756802460160000",
+              "start": 112,
+              "url": "https://t.co/ppBTwgCL6u"
+            },
+            {
+              "display_url": "x.com/tofupan_/statu…",
+              "end": 159,
+              "expanded_url": "https://twitter.com/tofupan_/status/2118667648393531860",
+              "start": 136,
+              "url": "https://t.co/Zw171UcODN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119756846563254555",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119756802460160000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 368,
+          "impression_count": 20140,
+          "like_count": 716,
+          "quote_count": 5,
+          "reply_count": 9,
+          "retweet_count": 70
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118667648393531860",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#ぱんの図解\nボブ・ミディアムが好きな人～🙋‍♀️💕\n何番が好き？\n\n今日は【ボブ・ミディアム編8選】✨\n切りっぱなし、外ハネ、ゆる巻きまで！\nこの図解を参考に簡単ヘアアレンジ！\n\n夏にやったリメイク版をリプへ👇（1/2） https://t.co/ppBTwgCL6u https://t.co/Zw171UcODN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-01-08T16:52:03.000Z",
+        "description": "Luka fans｜深柜mtx｜互fo｜07｜181/57｜泛性恋｜INTP｜坐标大连｜日语初学者｜随机掉落日常｜欢迎私信｜OCD，ASD，ADHD，Cluster B倾向｜可能有点攻击性，如有误伤抱歉｜希望和大家做朋友~  主队@realmadrid 逃生舱@KChiharu20 主人@YesterdayOrange",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 115,
+                "username": "realmadrid"
+              },
+              {
+                "end": 141,
+                "start": 130,
+                "username": "KChiharu20"
+              },
+              {
+                "end": 160,
+                "start": 144,
+                "username": "YesterdayOrange"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/pncyszdusc75790",
+                "end": 23,
+                "expanded_url": "https://ngl.link/pncyszdusc75790",
+                "start": 0,
+                "url": "https://t.co/TPt8JQZ6F0"
+              }
+            ]
+          }
+        },
+        "id": "1877035470615638016",
+        "is_identity_verified": false,
+        "location": "Castilla, Madrid",
+        "most_recent_tweet_id": "2120216276195037686",
+        "name": "Luka Megurine 03🍥",
+        "pinned_tweet_id": "1909615625351364662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1877035470615638016/1789407748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039258162285682688/lVZHAZnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4708,
+          "following_count": 5388,
+          "like_count": 9826,
+          "listed_count": 9,
+          "media_count": 2510,
+          "tweet_count": 8510
+        },
+        "url": "https://t.co/TPt8JQZ6F0",
+        "username": "LMegurine03",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-22T13:05:13.000Z",
+        "description": "AIイラストをもっと楽しく🎨\nポーズ・自作衣装・光表現を研究中。\n初心者向け図解や参加型企画も発信予定\n猫・犬好き🐾交流お気軽に\n流れる投稿より、残る記事📖",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "note.com/tofupan_/n/n9a…",
+                "end": 23,
+                "expanded_url": "https://note.com/tofupan_/n/n9a909c47b842?sub_rt=share_pw",
+                "start": 0,
+                "url": "https://t.co/d228Ega8tN"
+              }
+            ]
+          }
+        },
+        "id": "1958877578862936064",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120162781022593131",
+        "name": "ぱん🐼",
+        "pinned_tweet_id": "2119756846563254555",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1958877578862936064/1783129156",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117545132442738688/dn-4cfHi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2642,
+          "following_count": 1105,
+          "like_count": 26890,
+          "listed_count": 17,
+          "media_count": 1824,
+          "tweet_count": 10511
+        },
+        "url": "https://t.co/d228Ega8tN",
+        "username": "tofupan_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

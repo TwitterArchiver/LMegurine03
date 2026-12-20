@@ -1,0 +1,195 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123467888975847425"
+      ]
+    },
+    "author_id": "1877035470615638016",
+    "conversation_id": "2123467908240257271",
+    "created_at": "2026-11-19T17:26:16.000Z",
+    "display_text_range": [
+      0,
+      134
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T18:26:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123467908240257271"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/SD3rtkLVhx",
+          "end": 158,
+          "expanded_url": "https://x.com/LMegurine03/status/2123467908240257271/photo/1",
+          "media_key": "3_2123467888975847425",
+          "start": 135,
+          "url": "https://t.co/SD3rtkLVhx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123467908240257271",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123467888975847425"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "今天没什么事情就到大连图书馆鲁迅路分馆去看看，风格上确实很让人震撼，很有大正时代昭和初期日本公共机构的感觉，典雅但也很严肃，氛围上也确实如此，但相应的管理也比较严格，里面不能带包和水以外的饮料，只能拿需要的笔和书进去，大家在里面也是很安静的看书学习，几乎听不到一点声音 https://t.co/SD3rtkLVhx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_2123467888975847425",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXgSy15aoAEb3nC.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123467888975847425"
+          ]
+        },
+        "author_id": "1877035470615638016",
+        "conversation_id": "2123467908240257271",
+        "created_at": "2026-11-19T17:26:16.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T18:26:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123467908240257271"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SD3rtkLVhx",
+              "end": 158,
+              "expanded_url": "https://x.com/LMegurine03/status/2123467908240257271/photo/1",
+              "media_key": "3_2123467888975847425",
+              "start": 135,
+              "url": "https://t.co/SD3rtkLVhx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123467908240257271",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123467888975847425"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天没什么事情就到大连图书馆鲁迅路分馆去看看，风格上确实很让人震撼，很有大正时代昭和初期日本公共机构的感觉，典雅但也很严肃，氛围上也确实如此，但相应的管理也比较严格，里面不能带包和水以外的饮料，只能拿需要的笔和书进去，大家在里面也是很安静的看书学习，几乎听不到一点声音 https://t.co/SD3rtkLVhx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-01-08T16:52:03.000Z",
+        "description": "Luka fans｜深柜mtx｜互fo｜07｜181/57｜泛性恋｜INTP｜坐标大连｜日语初学者｜随机掉落日常｜欢迎私信｜OCD，ASD，ADHD，Cluster B倾向｜可能有点攻击性，如有误伤抱歉｜希望和大家做朋友~  主队@realmadrid 逃生舱@KChiharu20 主人@YesterdayOrange",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 115,
+                "username": "realmadrid"
+              },
+              {
+                "end": 141,
+                "start": 130,
+                "username": "KChiharu20"
+              },
+              {
+                "end": 160,
+                "start": 144,
+                "username": "YesterdayOrange"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/pncyszdusc75790",
+                "end": 23,
+                "expanded_url": "https://ngl.link/pncyszdusc75790",
+                "start": 0,
+                "url": "https://t.co/TPt8JQZ6F0"
+              }
+            ]
+          }
+        },
+        "id": "1877035470615638016",
+        "is_identity_verified": false,
+        "location": "Castilla, Madrid",
+        "most_recent_tweet_id": "2123467908240257271",
+        "name": "Luka Megurine 03🍥",
+        "pinned_tweet_id": "1909615625351364662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1877035470615638016/1789407748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039258162285682688/lVZHAZnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4781,
+          "following_count": 5444,
+          "like_count": 10030,
+          "listed_count": 9,
+          "media_count": 2549,
+          "tweet_count": 8623
+        },
+        "url": "https://t.co/TPt8JQZ6F0",
+        "username": "LMegurine03",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

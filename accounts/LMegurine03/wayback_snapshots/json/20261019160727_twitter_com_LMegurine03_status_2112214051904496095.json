@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112213942361862144",
+        "3_2112213968714715136",
+        "3_2112213996388679680",
+        "3_2112214028579995648"
+      ]
+    },
+    "author_id": "1877035470615638016",
+    "conversation_id": "2112214051904496095",
+    "created_at": "2026-10-19T16:07:27.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T17:07:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112214051904496095"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/b6Htf7ptBT",
+          "end": 35,
+          "expanded_url": "https://x.com/LMegurine03/status/2112214051904496095/photo/1",
+          "media_key": "3_2112213942361862144",
+          "start": 12,
+          "url": "https://t.co/b6Htf7ptBT"
+        },
+        {
+          "display_url": "pic.x.com/b6Htf7ptBT",
+          "end": 35,
+          "expanded_url": "https://x.com/LMegurine03/status/2112214051904496095/photo/1",
+          "media_key": "3_2112213968714715136",
+          "start": 12,
+          "url": "https://t.co/b6Htf7ptBT"
+        },
+        {
+          "display_url": "pic.x.com/b6Htf7ptBT",
+          "end": 35,
+          "expanded_url": "https://x.com/LMegurine03/status/2112214051904496095/photo/1",
+          "media_key": "3_2112213996388679680",
+          "start": 12,
+          "url": "https://t.co/b6Htf7ptBT"
+        },
+        {
+          "display_url": "pic.x.com/b6Htf7ptBT",
+          "end": 35,
+          "expanded_url": "https://x.com/LMegurine03/status/2112214051904496095/photo/1",
+          "media_key": "3_2112214028579995648",
+          "start": 12,
+          "url": "https://t.co/b6Htf7ptBT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112214051904496095",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112213942361862144"
+      },
+      {
+        "media_key": "3_2112213968714715136"
+      },
+      {
+        "media_key": "3_2112213996388679680"
+      },
+      {
+        "media_key": "3_2112214028579995648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这些拍的我是真的满意😋 https://t.co/b6Htf7ptBT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2112213942361862144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVAXY7wbMAAA3JT.jpg",
+        "width": 4080
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2112213968714715136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVAXad7b0AAeFgJ.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2112213996388679680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVAXcFBbAAAVqYQ.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2112214028579995648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVAXd88bgAAOeWr.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112213942361862144",
+            "3_2112213968714715136",
+            "3_2112213996388679680",
+            "3_2112214028579995648"
+          ]
+        },
+        "author_id": "1877035470615638016",
+        "conversation_id": "2112214051904496095",
+        "created_at": "2026-10-19T16:07:27.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T17:07:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112214051904496095"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/b6Htf7ptBT",
+              "end": 35,
+              "expanded_url": "https://x.com/LMegurine03/status/2112214051904496095/photo/1",
+              "media_key": "3_2112213942361862144",
+              "start": 12,
+              "url": "https://t.co/b6Htf7ptBT"
+            },
+            {
+              "display_url": "pic.x.com/b6Htf7ptBT",
+              "end": 35,
+              "expanded_url": "https://x.com/LMegurine03/status/2112214051904496095/photo/1",
+              "media_key": "3_2112213968714715136",
+              "start": 12,
+              "url": "https://t.co/b6Htf7ptBT"
+            },
+            {
+              "display_url": "pic.x.com/b6Htf7ptBT",
+              "end": 35,
+              "expanded_url": "https://x.com/LMegurine03/status/2112214051904496095/photo/1",
+              "media_key": "3_2112213996388679680",
+              "start": 12,
+              "url": "https://t.co/b6Htf7ptBT"
+            },
+            {
+              "display_url": "pic.x.com/b6Htf7ptBT",
+              "end": 35,
+              "expanded_url": "https://x.com/LMegurine03/status/2112214051904496095/photo/1",
+              "media_key": "3_2112214028579995648",
+              "start": 12,
+              "url": "https://t.co/b6Htf7ptBT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112214051904496095",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112213942361862144"
+          },
+          {
+            "media_key": "3_2112213968714715136"
+          },
+          {
+            "media_key": "3_2112213996388679680"
+          },
+          {
+            "media_key": "3_2112214028579995648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这些拍的我是真的满意😋 https://t.co/b6Htf7ptBT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-01-08T16:52:03.000Z",
+        "description": "Luka fans｜深柜mtx｜互fo｜07｜181/57｜泛性恋｜INTP｜坐标大连｜日语初学者｜随机掉落日常｜欢迎私信｜OCD，ASD，ADHD，Cluster B倾向｜可能有点攻击性，如有误伤抱歉｜希望和大家做朋友~  主队@realmadrid 逃生舱@KChiharu20 主人@YesterdayOrange",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 115,
+                "username": "realmadrid"
+              },
+              {
+                "end": 141,
+                "start": 130,
+                "username": "KChiharu20"
+              },
+              {
+                "end": 160,
+                "start": 144,
+                "username": "YesterdayOrange"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/pncyszdusc75790",
+                "end": 23,
+                "expanded_url": "https://ngl.link/pncyszdusc75790",
+                "start": 0,
+                "url": "https://t.co/TPt8JQZ6F0"
+              }
+            ]
+          }
+        },
+        "id": "1877035470615638016",
+        "is_identity_verified": false,
+        "location": "Castilla, Madrid",
+        "most_recent_tweet_id": "2112214051904496095",
+        "name": "Luka Megurine 03🍥",
+        "pinned_tweet_id": "1909615625351364662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1877035470615638016/1789407748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039258162285682688/lVZHAZnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4472,
+          "following_count": 5332,
+          "like_count": 9432,
+          "listed_count": 9,
+          "media_count": 2421,
+          "tweet_count": 8093
+        },
+        "url": "https://t.co/TPt8JQZ6F0",
+        "username": "LMegurine03",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

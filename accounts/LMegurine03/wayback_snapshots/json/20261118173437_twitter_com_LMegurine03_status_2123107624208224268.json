@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123107575701073920",
+        "3_2123107592977481728",
+        "3_2123107608315969536"
+      ]
+    },
+    "author_id": "1877035470615638016",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1405583886260736000",
+          "name": "Night scapes"
+        }
+      }
+    ],
+    "conversation_id": "2123107624208224268",
+    "created_at": "2026-11-18T17:34:37.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T18:34:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123107624208224268"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/juWXrN6xCZ",
+          "end": 111,
+          "expanded_url": "https://x.com/LMegurine03/status/2123107624208224268/photo/1",
+          "media_key": "3_2123107575701073920",
+          "start": 88,
+          "url": "https://t.co/juWXrN6xCZ"
+        },
+        {
+          "display_url": "pic.x.com/juWXrN6xCZ",
+          "end": 111,
+          "expanded_url": "https://x.com/LMegurine03/status/2123107624208224268/photo/2",
+          "media_key": "3_2123107592977481728",
+          "start": 88,
+          "url": "https://t.co/juWXrN6xCZ"
+        },
+        {
+          "display_url": "pic.x.com/juWXrN6xCZ",
+          "end": 111,
+          "expanded_url": "https://x.com/LMegurine03/status/2123107624208224268/photo/3",
+          "media_key": "3_2123107608315969536",
+          "start": 88,
+          "url": "https://t.co/juWXrN6xCZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123107624208224268",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123107575701073920"
+      },
+      {
+        "media_key": "3_2123107592977481728"
+      },
+      {
+        "media_key": "3_2123107608315969536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我觉得在晚上的话，用手机拍更极致的夜景真的不简单，第一张是AI算法修复过的，后面两张就是用raw拍摄，然后手动调整的，但是我感觉第一张反倒还更好一些，虽然都有或多或少的失真（ https://t.co/juWXrN6xCZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_2123107575701073920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXbLF2WacAAM6-d.jpg",
+        "width": 4096
+      },
+      {
+        "height": 2304,
+        "media_key": "3_2123107592977481728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXbLG2tbgAAtC8A.jpg",
+        "width": 4096
+      },
+      {
+        "height": 2304,
+        "media_key": "3_2123107608315969536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXbLHv2aQAA3qyw.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123107575701073920",
+            "3_2123107592977481728",
+            "3_2123107608315969536"
+          ]
+        },
+        "author_id": "1877035470615638016",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1405583886260736000",
+              "name": "Night scapes"
+            }
+          }
+        ],
+        "conversation_id": "2123107624208224268",
+        "created_at": "2026-11-18T17:34:37.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:34:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123107624208224268"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/juWXrN6xCZ",
+              "end": 111,
+              "expanded_url": "https://x.com/LMegurine03/status/2123107624208224268/photo/1",
+              "media_key": "3_2123107575701073920",
+              "start": 88,
+              "url": "https://t.co/juWXrN6xCZ"
+            },
+            {
+              "display_url": "pic.x.com/juWXrN6xCZ",
+              "end": 111,
+              "expanded_url": "https://x.com/LMegurine03/status/2123107624208224268/photo/2",
+              "media_key": "3_2123107592977481728",
+              "start": 88,
+              "url": "https://t.co/juWXrN6xCZ"
+            },
+            {
+              "display_url": "pic.x.com/juWXrN6xCZ",
+              "end": 111,
+              "expanded_url": "https://x.com/LMegurine03/status/2123107624208224268/photo/3",
+              "media_key": "3_2123107608315969536",
+              "start": 88,
+              "url": "https://t.co/juWXrN6xCZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123107624208224268",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123107575701073920"
+          },
+          {
+            "media_key": "3_2123107592977481728"
+          },
+          {
+            "media_key": "3_2123107608315969536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我觉得在晚上的话，用手机拍更极致的夜景真的不简单，第一张是AI算法修复过的，后面两张就是用raw拍摄，然后手动调整的，但是我感觉第一张反倒还更好一些，虽然都有或多或少的失真（ https://t.co/juWXrN6xCZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-01-08T16:52:03.000Z",
+        "description": "Luka fans｜深柜mtx｜互fo｜07｜181/57｜泛性恋｜INTP｜坐标大连｜日语初学者｜随机掉落日常｜欢迎私信｜OCD，ASD，ADHD，Cluster B倾向｜可能有点攻击性，如有误伤抱歉｜希望和大家做朋友~  主队@realmadrid 逃生舱@KChiharu20 主人@YesterdayOrange",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 115,
+                "username": "realmadrid"
+              },
+              {
+                "end": 141,
+                "start": 130,
+                "username": "KChiharu20"
+              },
+              {
+                "end": 160,
+                "start": 144,
+                "username": "YesterdayOrange"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/pncyszdusc75790",
+                "end": 23,
+                "expanded_url": "https://ngl.link/pncyszdusc75790",
+                "start": 0,
+                "url": "https://t.co/TPt8JQZ6F0"
+              }
+            ]
+          }
+        },
+        "id": "1877035470615638016",
+        "is_identity_verified": false,
+        "location": "Castilla, Madrid",
+        "most_recent_tweet_id": "2123107624208224268",
+        "name": "Luka Megurine 03🍥",
+        "pinned_tweet_id": "1909615625351364662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1877035470615638016/1789407748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039258162285682688/lVZHAZnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4767,
+          "following_count": 5432,
+          "like_count": 9999,
+          "listed_count": 9,
+          "media_count": 2546,
+          "tweet_count": 8607
+        },
+        "url": "https://t.co/TPt8JQZ6F0",
+        "username": "LMegurine03",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
